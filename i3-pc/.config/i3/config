@@ -120,6 +120,8 @@ bindsym $mod+exclamdown exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK
 bindsym --whole-window $mod+button4 exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +1%
 bindsym --whole-window $mod+button5 exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ -1%
 bindsym $mod+t exec --no-startup-id google-chrome-stable --profile-directory="Default" --app=https://tidal.com/
+# Dependencias Super+Y: sudo pacman -S ytfzf rofi kitty mpv yt-dlp jq curl
+bindsym $mod+y exec --no-startup-id $commands/youtube-search
 
 # exec --no-startup-id streamdeck -n
 exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork

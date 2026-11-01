@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+query=$(rofi -dmenu -p "Buscar en YouTube:")
+[ -n "$query" ] || exit 0
+exec kitty --title "YouTube" -e ytfzf -D "$query"
