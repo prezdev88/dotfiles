@@ -24,7 +24,3 @@ _get_request () {
         -H "Accept-Language: es-CL,es;q=0.9,en;q=0.5" \
         --compressed
 }
-
-external_menu () {
-    tr -s '[:blank:]' ' ' | remove_ansi_escapes | rofi -dmenu -i -l 24 -p "$1"
-}

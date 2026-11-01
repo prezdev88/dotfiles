@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
 query=$(rofi -dmenu -p "Buscar en YouTube:")
 [ -n "$query" ] || exit 0
+export YTFZF_CONFIG_FILE="$HOME/.config/ytfzf/rofi-menu.conf"
 exec kitty --title "YouTube" -e ytfzf -D "$query"
