@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+refresh_picom() {
+    if /usr/bin/pkill -USR1 -u "$UID" -x picom; then
+        printf 'Requested Picom reinitialization.\n'
+    fi
+}
+
+if [[ "${1:-}" == "--refresh" ]]; then
+    refresh_picom
+    exit 0
+fi
+
+/usr/bin/gdbus monitor --system \
+    --dest org.freedesktop.login1 \
+    --object-path /org/freedesktop/login1 |
+    while IFS= read -r event; do
+        case "$event" in
+            *"org.freedesktop.login1.Manager.PrepareForSleep (false,)"*)
+                # Allow the display driver to finish restoring the screen.
+                /usr/bin/sleep 2
+                refresh_picom
+                ;;
+        esac
+    done

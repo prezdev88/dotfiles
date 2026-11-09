@@ -107,11 +107,13 @@ bindsym $mod+Tab exec --no-startup-id $commands/show-windows
 bindsym $mod+Shift+w exec --no-startup-id google-chrome-stable --profile-directory="Default" --app=https://web.whatsapp.com/
 bindsym $mod+Delete exec --no-startup-id $commands/kill
 bindsym $mod+Shift+d exec --no-startup-id $commands/drun
-bindsym $mod+Shift+h exec --no-startup-id $commands/fish-history
+bindsym $mod+Shift+h exec --no-startup-id systemctl hibernate
+bindsym $mod+Shift+s exec --no-startup-id systemctl suspend
 bindsym $mod+Shift+y exec --no-startup-id ~/.config/polybar/launch.sh
 bindsym Scroll_Lock exec --no-startup-id $commands/lock
 bindsym $mod+l exec --no-startup-id $commands/lock
 bindsym $mod+b exec --no-startup-id blueman-manager
+bindsym $mod+c exec --no-startup-id google-chrome-stable --profile-directory="Default" --app=https://www.crunchyroll.com/es/discover
 bindsym $mod+Shift+b exec --no-startup-id $commands/connect_sony_headphones.sh
 bindsym $mod+Shift+$alt+b exec --no-startup-id $commands/rofi_bluetooth.sh
 bindsym $mod+Shift+m exec --no-startup-id $commands/toggle_mic.sh
