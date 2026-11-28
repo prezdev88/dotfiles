@@ -91,7 +91,8 @@ bindsym $mod+i exec --no-startup-id $commands/search-projects
 bindsym $mod+n exec --no-startup-id mousepad
 bindsym $mod+F1 exec --no-startup-id google-chrome-stable --profile-directory="Default"
 bindsym $mod+F2 exec --no-startup-id code ~/.config/i3/config
-bindsym $mod+F3 exec --no-startup-id google-chrome-stable --profile-directory="Profile 1" --app=https://music.youtube.com
+# bindsym $mod+F3 exec --no-startup-id google-chrome-stable --profile-directory="Profile 1" --app=https://music.youtube.com
+bindsym $mod+F3 exec --no-startup-id ytm-rs
 bindsym $mod+F4 exec --no-startup-id google-chrome-stable --profile-directory="Default" --app=https://youtube.com
 bindsym $mod+F5 exec --no-startup-id thunar
 bindsym $mod+F6 exec --no-startup-id google-chrome-stable --profile-directory="Default" --app=https://devdocs.io/
