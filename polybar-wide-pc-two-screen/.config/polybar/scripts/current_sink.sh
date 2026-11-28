@@ -19,6 +19,9 @@ case "$current_sink" in
     bluez_sink.38_18_4C_4C_0D_EF.a2dp_sink)
         echo "%{F#03A9F4}󰂯%{F-} WH-1000XM3"  # Azul
         ;;
+    bluez_sink.50_1B_6A_A7_9D_22.a2dp_sink)
+        echo "%{F#03A9F4}󰂯%{F-} Sony SRS-XP700"  # Azul
+        ;;
     alsa_output.pci-0000_00_1f.3.analog-stereo)
         echo "%{F#FF0000}󱡬%{F-} Altavoces Analógicos"  # Rojo
         ;;
