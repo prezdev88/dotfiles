@@ -16,6 +16,9 @@ fi
 
 # Mapear nombres internos a descripciones personalizadas
 case "$current_sink" in
+    bluez_sink.58_18_62_14_2F_4D.*)
+        echo "%{F#03A9F4}󰂯%{F-} WH-1000XM5"  # Azul
+        ;;
     bluez_sink.38_18_4C_4C_0D_EF.a2dp_sink)
         echo "%{F#03A9F4}󰂯%{F-} WH-1000XM3"  # Azul
         ;;

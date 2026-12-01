@@ -1,6 +1,11 @@
 #!/bin/bash
 
-CARD="bluez_card.38_18_4C_4C_0D_EF"
+# El XM5 es el predeterminado; el XM3 sigue disponible con el argumento xm3.
+case "${1:-xm5}" in
+    xm5) CARD="bluez_card.58_18_62_14_2F_4D" ;;
+    xm3) CARD="bluez_card.38_18_4C_4C_0D_EF" ;;
+    *) echo "Uso: $0 [xm5|xm3]" >&2; exit 2 ;;
+esac
 
 # Obtiene el perfil activo de la tarjeta
 CURRENT_PROFILE=$(pactl list cards | grep -A 50 "$CARD" | grep -E "Perfil Activo:|Active Profile:" | head -n 1 | awk -F': ' '{print $2}')
